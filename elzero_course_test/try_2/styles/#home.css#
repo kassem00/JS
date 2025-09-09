@@ -1,0 +1,366 @@
+body {
+    background-color: black;
+}
+
+.navbar {
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-radius: 0px 0px 0px 0px;
+    border-color: red;
+    border-style: hidden;
+
+    box-shadow: 0 4px 30px rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.navbar h2 {
+    position: absolute;
+    text-align: center;
+}
+
+.navbar a,
+.dropbtn {
+    float: right;
+    display: flexbox;
+    color: red;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.dropdown {
+    float: left;
+    overflow: hidden;
+}
+
+.dropdown .dropbtn {
+    border: none;
+    outline: none;
+    color: red
+    background-color: inherit;
+
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    MIN-WIDTH: 160PX;
+    BOX-SHADOW: 0PX 8PX 16PX 0PX RGBA(0, 0, 0, 0.2);
+    Z-INDEX: 1;
+}
+
+.DROPDOWN-CONTENT A {
+    FLOAT: NONE;
+    COLOR: BLACK;
+    PADDING: 12PX 16PX;
+    TEXT-DECORATION: NONE;
+    DISPLAY: BLOCK;
+    TEXT-ALIGN: LEFT;
+}
+
+.DROPDOWN-CONTENT A:HOVER {
+    BACKGROUND-COLOR: #RED;
+}
+
+.DROPDOWN:HOVER .DROPDOWN-CONTENT {
+    DISPLAY: BLOCK;
+}
+
+.HERO-IMAGE {
+    WIDTH: 100%;
+    BACKGROUND-POSITION: CENTER;
+    BACKGROUND-REPEAT: NO-REPEAT;
+    BACKGROUND-SIZE: COVER;
+    POSITION: RELATIVE;
+    TEXT-ALIGN: CENTER;
+    COLOR: WHITE;
+}
+
+.SECTION {
+    PADDING: 50PX;
+    TEXT-ALIGN: CENTER;
+}
+
+BODY {
+    FONT-FAMILY: ARIAL, SANS-SERIF;
+    PADDING-TOP: 50PX;
+
+}
+
+** .RED-BOX FORM A {
+    POSITION: RELATIVE;
+    DISPLAY: INLINE-BLOCK;
+    PADDING: 10PX 20PX;
+    COLOR: HWB(0 1% 4%);
+    FONT-SIZE: 16PX;
+    TEXT-DECORATION: NONE;
+    TEXT-TRANSFORM: UPPERCASE;
+    OVERFLOW: HIDDEN;
+    TRANSITION: 0.5S;
+    MARGIN-TOP: 40PX;
+    LETTER-SPACING: 4PX;
+}
+
+.RED-BOX A:HOVER {
+    BACKGROUND: HWB(0 1% 4%);
+    COLOR: #FFF;
+    BORDER-RADIUS: 5PX;
+    BOX-SHADOW: 0 0 5PX HWB(0 1% 4%), 0 0 25PX HWB(0 1% 4%), 0 0 50PX HWB(0 1% 4%), 0 0 100PX HWB(0 1% 4%);
+}
+
+.RED-BOX A SPAN {
+    POSITION: ABSOLUTE;
+    DISPLAY: BLOCK;
+}
+
+.RED-BOX A SPAN:NTH-CHILD(1) {
+    TOP: 0;
+    LEFT: -100%;
+    WIDTH: 100%;
+    HEIGHT: 2PX;
+    BACKGROUND: LINEAR-GRADIENT(90DEG, TRANSPARENT, HWB(0 1% 4%));
+    ANIMATION: BTN-ANIM1 1S LINEAR INFINITE;
+}
+
+@KEYFRAMES BTN-ANIM1 {
+    0% {
+        LEFT: -100%;
+    }
+
+    50%,
+    100% {
+        LEFT: 100%;
+    }
+}
+
+.RED-BOX A SPAN:NTH-CHILD(2) {
+    TOP: -100%;
+    RIGHT: 0;
+    WIDTH: 2PX;
+    HEIGHT: 100%;
+    BACKGROUND: LINEAR-GRADIENT(180DEG, TRANSPARENT, HWB(0 1% 4%));
+    ANIMATION: BTN-ANIM2 1S LINEAR INFINITE;
+    ANIMATION-DELAY: 0.25S;
+}
+
+@KEYFRAMES BTN-ANIM2 {
+    0% {
+        TOP: -100%;
+    }
+
+    50%,
+    100% {
+        TOP: 100%;
+    }
+}
+
+.RED-BOX A SPAN:NTH-CHILD(3) {
+    BOTTOM: 0;
+    RIGHT: 100%;
+    WIDTH: 100%;
+    HEIGHT: 2PX;
+    BACKGROUND: LINEAR-GRADIENT(270DEG, TRANSPARENT, HWB(0 1% 4%));
+    ANIMATION: BTN-ANIM3 1S LINEAR INFINITE;
+    ANIMATION-DELAY: 0.5S;
+}
+
+@KEYFRAMES BTN-ANIM3 {
+    0% {
+        RIGHT: -100%;
+    }
+
+    50%,
+    100% {
+        RIGHT: 100%;
+    }
+}
+
+.RED-BOX A SPAN:NTH-CHILD(4) {
+    BOTTOM: -100%;
+    LEFT: 0;
+    WIDTH: 2PX;
+    HEIGHT: 100%;
+    BACKGROUND: LINEAR-GRADIENT(360DEG, TRANSPARENT, HWB(0 1% 4%));
+    ANIMATION: BTN-ANIM4 1S LINEAR INFINITE;
+    ANIMATION-DELAY: 0.75S;
+}
+
+@KEYFRAMES BTN-ANIM4 {
+    0% {
+        BOTTOM: -100%;
+    }
+
+    50%,
+    100% {
+        BOTTOM: 100%;
+    }
+}
+
+.HERO-IMAGE {
+    WIDTH: 100VW;
+    HEIGHT: 60VH;
+    OVERFLOW: HIDDEN;
+    BACKGROUND-IMAGE: URL("BB.JPG");
+    OBJECT-FIT: FILL;
+}
+
+#MAIN_IM {
+    POSITION: ABSOLUTE;
+    LEFT: 50%;
+    TRANSFORM: TRANSLATEX(-50%);
+    MIN-WIDTH: 100%;
+    MIN-HEIGHT: 100%;
+    OBJECT-FIT: COVER;
+
+}
+
+
+.SECTION {
+    BACKGROUND-COLOR: #FFF;
+    COLOR: #333;
+    PADDING: 20PX;
+    BOX-SHADOW: 0 0 10PX RGBA(0, 0, 0, 0.1);
+    WIDTH: 80%;
+    MARGIN: 20PX AUTO;
+    BORDER-RADIUS: 8PX;
+    BACKGROUND: RGBA(18, 18, 18, 0.44);
+    BORDER-RADIUS: 16PX;
+    BOX-SHADOW: 0 4PX 30PX RGBA(0, 0, 0, 0.1);
+    BACKDROP-FILTER: BLUR(11.9PX);
+    -WEBKIT-BACKDROP-FILTER: BLUR(11.9PX);
+    BORDER: 1PX SOLID RGBA(18, 18, 18, 0.3);
+    BORDER-COLOR: WHITE;
+}
+
+.SECTION H2 {
+    COLOR: WHITE;
+    TEXT-ALIGN: CENTER;
+    MARGIN-BOTTOM: 20PX;
+    FONT-SIZE: 2EM;
+}
+
+.SECTION P {
+    COLOR: #DDD;
+}
+
+.CONTENT {
+    DISPLAY: FLEX;
+    JUSTIFY-CONTENT: SPACE-BETWEEN;
+    ALIGN-ITEMS: CENTER;
+
+
+}
+
+.LEFT {
+    WIDTH: 50%;
+    PADDING-RIGHT: 20PX;
+}
+
+.RIGHT {
+    WIDTH: 50%;
+    TEXT-ALIGN: RIGHT;
+}
+
+.ABOUT-IMAGE {
+    WIDTH: 100%;
+    HEIGHT: AUTO;
+    BORDER-RADIUS: 8PX;
+}
+
+
+
+.CONTAINER {
+    WIDTH: 80%;
+    MARGIN: 20PX AUTO;
+    PADDING: 20PX;
+    BOX-SHADOW: 0 0 10PX RGBA(0, 0, 0, 0.1);
+}
+
+H1,
+H2 {
+    COLOR: RED;
+}
+
+UL {
+    LIST-STYLE-TYPE: NONE;
+    COLOR: WHITE;
+    PADDING: 0;
+}
+
+
+
+
+LI {
+    MARGIN-BOTTOM: 10PX;
+}
+
+P,
+LI {
+    FONT-SIZE: 16PX;
+}
+
+#SYNC {
+    COLOR: RED;
+}
+
+
+
+
+
+
+.SIGN_FORM {
+    POSITION: RELATIVE;
+    TEXT-ALIGN: CENTER;
+    BACKGROUND: RGBA(0, 0, 0, 0.11);
+    PADDING: 40PX;
+    BORDER-RADIUS: 50PX 50PX 0PX 0PX;
+    BOX-SHADOW: 0 4PX 30PX RGBA(0, 0, 0, 0.1);
+    BACKDROP-FILTER: BLUR(10PX);
+    -WEBKIT-BACKDROP-FILTER: BLUR(20PX);
+    BORDER: 1PX SOLID RGBA(88, 88, 88, 0.88);
+    MARGIN-TOP: 50PX;
+
+}
+
+.SIGN_FORM H1 {
+    COLOR: #FFF;
+    MARGIN-BOTTOM: 20PX;
+}
+
+.SIGN_FORM P {
+    DISPLAY: FLEX;
+    JUSTIFY-CONTENT: CENTER;
+    GAP: 40PX;
+}
+
+
+BUTTON {
+    BACKGROUND: NONE;
+    BORDER: NONE;
+    CURSOR: POINTER;
+    FILTER: INVERT(44%) SEPIA(70%) SATURATE(0%) HUE-ROTATE(86DEG) BRIGHTNESS(500%) CONTRAST(119%);
+    PADDING: 20PX;
+    BORDER-RADIUS: 50%;
+    BOX-SHADOW: 0 4PX 30PX RGBA(255, 255, 255, 0.08);
+    TRANSITION: ALL 0.3S EASE;
+}
+
+BUTTON :HOVER {
+    CURSOR: HAND;
+}
+
+.ICON_LOGO {
+    HEIGHT: 50PX;
+    WIDTH: AUTO;
+}
+
+.SIGN_FORM SPAN {
+    POSITION: ABSOLUTE;
+    DISPLAY: BLOCK;
+}

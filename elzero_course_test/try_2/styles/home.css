@@ -1,0 +1,30 @@
+#hea {
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.right {
+    font-size: medium;
+    font-weight: 100;
+    text-align: right;
+    height: 100;
+    border-color: black;
+    border-style: double;
+    margin-right: 20%;
+    margin-left: 20%;
+    margin-top: 20%;
+    margin-bottom: 20%;
+}
+
+.left {
+    font-size: medium;
+    font-weight: 100;
+    text-align: left;
+}
+
+.center {
+    font-size: medium;
+    font-weight: 100;
+    text-align: center;
+}

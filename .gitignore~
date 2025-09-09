@@ -1,0 +1,6 @@
+# Never track node_modules anywhere
+**/node_modules/
+**/dist/
+**/build/
+
+*.zip

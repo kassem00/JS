@@ -1,0 +1,211 @@
+Sensor: {
+  'EPL_SENSOR ALS/PS EPL_SENSOR': { values: [ 80.99995422363281 ] },
+  'BMI160 Accelerometer -Wakeup Secondary': {
+    values: [ 1.7553977966308594, -0.5015850067138672, 9.886764526367188 ]
+  },
+  'BMI160 Accelerometer Uncalibrated': {
+    values: [
+      1.7544994354248047,
+      -0.5000877380371094,
+      9.886764526367188,
+      0,
+      0,
+      0
+    ]
+  },
+  'BMI160 Accelerometer Uncalibrated -Wakeup Secondary': {
+    values: [
+      1.7544994354248047,
+      -0.5000877380371094,
+      9.886764526367188,
+      0,
+      0,
+      0
+    ]
+  },
+  'BMI160 Accelerometer': {
+    values: [ 1.7625846862792969, -0.5024833679199219, 9.885866165161133 ]
+  },
+  'BMI160 Gyroscope': {
+    values: [
+      -0.000667572021484375,
+      0.000400543212890625,
+      -0.001201629638671875
+    ]
+  },
+  'BMI160 Gyroscope -Wakeup Secondary': {
+    values: [
+      -0.000667572021484375,
+      0.000400543212890625,
+      -0.001201629638671875
+    ]
+  },
+  'BMI160 Gyroscope Uncalibrated': {
+    values: [
+      0.00213623046875,
+      0.005340576171875,
+      -0.00213623046875,
+      0.002777099609375,
+      0.004974365234375,
+      -0.000946044921875
+    ]
+  },
+  'BMI160 Gyroscope Uncalibrated -Wakeup Secondary': {
+    values: [
+      0.00213623046875,
+      0.005340576171875,
+      -0.00213623046875,
+      0.002777099609375,
+      0.004974365234375,
+      -0.000946044921875
+    ]
+  },
+  'EPL_SENSOR ALS/PS EPL_SENSOR -Wakeup Secondary': { values: [ 80.99995422363281 ] },
+  'EPL_SENSOR ALS/PS EPL_SENSOR -Non Wakeup Secondary': { values: [ 5.000278472900391 ] },
+  'MMC5603NJ Magnetometer': { values: [ -43.15185546875, 23.73046875, -13.53759765625 ] },
+  'MMC5603NJ Magnetometer -Wakeup Secondary': { values: [ -43.15185546875, 23.73046875, -13.53759765625 ] },
+  'MMC5603NJ Magnetometer Uncalibrated': {
+    values: [
+      17.87109375,
+      11.5234375,
+      133.49609375,
+      61.016845703125,
+      -12.20245361328125,
+      147.03521728515625
+    ]
+  },
+  'Step Counter': { values: [ 0 ] },
+  'Step Counter -Wakeup Secondary': { values: [ 0 ] },
+  'MMC5603NJ Magnetometer Uncalibrated -Wakeup Secondary': {
+    values: [
+      17.87109375,
+      11.5234375,
+      133.49609375,
+      61.016845703125,
+      -12.20245361328125,
+      147.03521728515625
+    ]
+  },
+  AMD: {
+    values: [
+      1, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0
+    ]
+  },
+  'Motion Accel': {//  its like 'Gravity' sensor u have the 3 vector sensor reading and but motion means it will incress above 9 or -9 
+    values: [
+      1.830322265625,
+      -0.5184783935546875,
+      9.88983154296875,
+      2.802596928649634e-45,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  'Linear Acceleration -Wakeup Secondary': {
+    values: [
+      0.011151671409606934,
+      -0.004204541444778442,
+      0.0011053085327148438
+    ]
+  },
+  'Gravity -Wakeup Secondary': {
+    values: [ 1.7175348997116089, -0.4868118166923523, 9.642793655395508 ]
+  },
+  'Linear Acceleration': {
+    values: [
+      0.011151671409606934,
+      -0.004204541444778442,
+      0.0011053085327148438
+    ]
+  },
+  'Game Rotation Vector': {
+    values: [
+      -0.0204700268805027,
+      -0.08908040821552277,
+      0.05008913204073906,
+      0.9945535063743591
+    ]
+  },
+  Gravity: {// this the goat u have the 3 vector sensor reading {9, -9} in opsite side 
+    values: [ 1.7175348997116089, -0.4868118166923523, 9.642793655395508 ]
+  },
+  'Game Rotation Vector -Wakeup Secondary': {
+    values: [
+      -0.0204700268805027,
+      -0.08908040821552277,
+      0.05008913204073906,
+      0.9945535063743591
+    ]
+  },
+  'Orientation -Wakeup Secondary': {
+    values: [ 59.863525390625, 2.8900957107543945, 10.086793899536133 ]
+  },
+  Orientation: {
+    values: [ 59.863525390625, 2.8900957107543945, 10.086793899536133 ]
+  },
+  'Rotation Vector -Wakeup Secondary': {
+    values: [
+      -0.06562044471502304,
+      -0.0636262372136116,
+      -0.498799592256546,
+      0.861884355545044,
+      0.1745329201221466
+    ]
+  },
+  'Rotation Vector': {
+    values: [
+      -0.06562044471502304,
+      -0.0636262372136116,
+      -0.498799592256546,
+      0.861884355545044,
+      0.1745329201221466
+    ]
+  },
+  'GeoMagnetic Rotation Vector': {
+    values: [
+      -0.0656510442495346,
+      -0.06339810788631439,
+      -0.5000559091567993,
+      0.8611705303192139,
+      0.1745329201221466
+    ]
+  },
+  'GeoMagnetic Rotation Vector -Wakeup Secondary': {
+    values: [
+      -0.0656510442495346,
+      -0.06339810788631439,
+      -0.5000559091567993,
+      0.8611705303192139,
+      0.1745329201221466
+    ]
+  },
+  RMD: {
+    values: [
+      1, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0
+    ]
+  },
+  'Persistent Motion Detector': {
+    values: [
+      1, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0
+    ]
+  },
+  DeviceOrientation: { values: [ 1 ] },
+  'DeviceOrientation -Wakeup Secondary': { values: [ 1 ] },
+  'Tilt Detector': { values: [ 1 ] }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Color Cycle</title>
+    <style>
+        /* Center everything */
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Circle container */
+        .circule {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid black;
+            background: white;
+        }
+
+        .circule span {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            border-radius: 50%;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        /* Positioning elements in a circular way */
+        .circule .center {
+            background: #ffcc00;
+        }
+
+        .circule .right span:nth-child(1) { top: 10px; left: 75%; background: red; }
+        .circule .right span:nth-child(2) { bottom: 10px; left: 75%; background: blue; }
+        .circule .left span:nth-child(1) { top: 10px; left: 10%; background: green; }
+        .circule .left span:nth-child(2) { bottom: 10px; left: 10%; background: purple; }
+
+        /* Button */
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="hea">The Heading Page</h1>
+
+    <div class="circule">
+        <span class="center">one</span>
+        <div class="right">
+            <span>two</span>
+            <span>six</span>
+        </div>
+        <div class="left">
+            <span>three</span>
+            <span>five</span>
+        </div>
+        <span class="center">four</span>
+    </div>
+
+    <button id="cycleColors">Cycle Colors</button>
+
+    <script src="scripts/t1.js"></script>
+
+</body>
+</html>

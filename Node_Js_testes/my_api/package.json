@@ -1,0 +1,24 @@
+{
+  "name": "my_api",
+  "version": "1.0.0",
+  "main": "api.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --env-file=.env main.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@prisma/client": "^5.12.0",
+    "bcrypt": "^6.0.0",
+    "mongodb": "^6.5.0"
+  },
+  "devDependencies": {
+    "mongoose": "^7.8.7",
+    "nodemon": "^3.1.0",
+    "prisma": "^5.12.0",
+    "redis": "^5.5.6"
+  }
+}

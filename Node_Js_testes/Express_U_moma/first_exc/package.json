@@ -1,0 +1,15 @@
+{
+  "name": "first_exc",
+  "version": "1.0.0",
+  "main": "fir.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon  fir.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
